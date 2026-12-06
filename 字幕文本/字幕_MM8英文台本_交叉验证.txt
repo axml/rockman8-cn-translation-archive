@@ -1,0 +1,104 @@
+============================================================
+Mega Man 8 英文剧情台本（交叉验证用，非翻译来源）
+来源: https://www.neoseeker.com/mm8/faqs/121624-mega-man-8-script.html
+抓取: 2026-11-21  —  仅用于核对日文识别的剧情顺序与语义，中文一律据日文原文直译
+============================================================
+
+[Introduction / 开场 mid1]
+Bass: MegaMan, today we finish this!
+MegaMan: Hey Bass, why must I fight you? We are not enemies!
+Bass: Shut up!
+Roll: MegaMan!
+MegaMan: Roll!
+Roll: MegaMan, hurry! You must come with me!
+Bass: You can't leave yet!
+MegaMan: Rush Jet!
+MegaMan: Bass, we'll have to take care of this some other time.
+Bass: Don't run away, you coward. You'll pay for this insult! I'll be back...
+MegaMan: Dr. Light, what is the problem?
+Dr. Light: A strange meteor has struck the Earth just awhile ago.
+Dr. Light: This meteor seems to be emitting a powerful energy signature.
+           Something this powerful must not fall into the hands of evil.
+MegaMan: I understand, Dr. Light. I'm on it.
+Dr. Light: Thank you, MegaMan. If you can, please bring the meteor back.
+MegaMan: Ok!
+
+[Evil Energy / 研究所 mid2]
+MegaMan: Dr. Light, how's it going? Will he be ok?
+Dr. Light: I'm almost finished. The battery will be charged in ten minutes.
+MegaMan: That's good. By the way, what do you make of these?
+Dr. Light: These? These seem to be energy resources... but I've never seen
+           this type on Earth. I don't know where this energy came from,
+           but we cannot let it fall into Dr. Wily's hands...
+           You must recover all the energy immediately, MegaMan!
+MegaMan: But where is Dr. Wily?
+Dr. Light: That's a good question. We may be able to locate another energy
+           emission from the radar room. When we find that meteor,
+           we will find Dr. Wily.
+Robot: He... he still lives... Waaaarrrrgh!
+MegaMan: What the?!
+Dr. Light: MegaMan, you must go after him! We don't know who he is,
+           and it could be dangerous to leave him alone!
+MegaMan: Yes sir! Let's go, Rush!
+
+[Duo / 威利与迪欧 mid3]
+MegaMan: That must be it over there!
+MegaMan: I can see it!
+MegaMan: Waaaahhh!! Ah...!
+Rush: Awooo!!!!
+MegaMan: Rush!
+Dr. Wily: I'm impressed! I didn't think you'd make it this far, MegaMan!
+          However, I don't have time to deal with you! Say goodnight!
+MegaMan: Rush? Rush...
+Robot: Are you okay?
+MegaMan: Who are you?
+Robot: My name is Duo. I was born with the sole purpose to eliminate
+       the evil energy from this universe.
+Duo: Here he comes!
+MegaMan: Duo, that thing... It's just like the one that I gave to Dr. Light.
+Duo: Yes. This is what you people call "Evil Energy." According to the
+     studies I've done so far, the one who obtained the original energy
+     must be a being of complete evil. This kind of energy absorbs the
+     evil in a person's mind and then multiplies. Judging by the quick
+     rate of its growth, it'll take over the planet in a matter of days!
+     We must stop it!
+Duo: It seems that the original energy exists within that tower. But...
+     a barrier prohibits me from going there. I will destroy the rest of
+     the evil energy that has spread throughout the Earth. You search and
+     destroy the energy sources for that barrier.
+MegaMan: Let's do it!
+MegaMan: Time to go, Rush!
+
+[Thank You / 结尾 end]
+Duo (thinking): This is not good. He's been affected by the Evil Energy.
+                He will die soon!
+Duo: If your mind is not completely taken by the evil, you'll be saved.
+     MegaMan... I can see into your mind...
+Duo: You... have been working so hard for justice.
+Duo: With your help, this planet will survive.
+ProtoMan: What happened? MegaMan!
+Duo: He's going to be okay. He will regain consciousness soon.
+     My job is done. I must go. I'll leave Mega Man up to you.
+Duo: But... there's one more thing.
+ProtoMan: Hm?
+Duo: I have a... favor to ask.
+Roll: Wake up! Wake up, MegaMan!
+MegaMan: Roll!
+Roll: MegaMan, you're okay!
+Auto: Alright!
+Eddie: Yippee!!
+MegaMan: Am I alive?
+Dr. Light: Yes, you are. Duo saved you.
+MegaMan: Duo...!
+ProtoMan: Duo is gone.
+MegaMan: ProtoMan!
+ProtoMan: MegaMan, I have a message to give you from Duo.
+MegaMan: From Duo? What is it?
+ProtoMan: He said, "Thank you."
+MegaMan: Duo... Me too. Thank you... Duo!
+
+★ 角色日中对照:
+  ロックマン=MegaMan 洛克人 / フォルテ=Bass 佛鲁迪 / ロール=Roll 萝露
+  ラッシュ=Rush 拉什 / ドクター・ライト=Dr. Light 莱特博士 / ワイリー=Dr. Wily 威利博士
+  デュオ=Duo 迪欧（whisper 误识别为 リュウオ/ディオン）/ ブルース=ProtoMan 布鲁斯
+  ロックバスター 等武器名沿用既有译法。
